@@ -1,0 +1,55 @@
+body {
+    height: 1850px;
+}
+.divider {
+    border-left: 2px solid red;
+    height: 30px;
+    margin: 0;
+}
+.navbar{
+    width: 75vw;
+    margin: auto;
+    font-weight: bold;
+    box-shadow:2px 4px 10px rgba(0, 0, 0, 0.3);
+    margin-bottom: 6%;
+    
+}
+.nav-link:hover{
+    color: green !important;
+}
+.dropdown-item:hover{
+    color: green !important;
+}
+.card{
+    width: 100%;
+    height: 300px;
+    margin: auto;
+    padding-top: 15%;
+    border: 0 solid aliceblue;
+    border-radius: 5px;
+    box-shadow:2px 4px 10px rgba(0, 0, 0, 0.3);
+    word-spacing: 2px;
+    font-size: 20px;
+}
+.middle {
+    margin-top: 30px;
+    margin-bottom: 15%;
+}
+.fa-grip-lines{
+    color: orange;
+}
+.fa-layer-group{
+    color: palevioletred;
+}
+.fa-cc-amazon-pay{
+    color: burlywood;
+}
+.fa-record-vinyl{
+    color: orangered;
+}
+.fa-gamepad{
+    color: aqua;
+}
+.nav-pills {
+    margin: 0 40%;
+}
